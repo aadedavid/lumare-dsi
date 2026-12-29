@@ -1,53 +1,52 @@
 # Lumaré
 
-Sua canoa encalhou numa ilha que não está em nenhum mapa. Jogo brasileiro de construir e explorar ilhas em 3D no Nintendo DSi.
+**English** · [Português](README.pt-BR.md)
 
-<img src="telas/jogando.gif" alt="Lumaré em funcionamento" width="256">
+Your canoe ran aground on an island that is not on any map. A Brazilian 3D game about building and exploring islands on the Nintendo DSi, free to download.
 
-**[Baixar a versão 0.11](https://github.com/aadedavid/lumare-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+<img src="telas/jogando.gif" alt="Lumaré running" width="256">
+
+**[Download version 0.11](https://github.com/aadedavid/lumare-dsi/releases/latest)** · [Watch the video](press/lumare-trailer.mp4) · [Page on aadedavid.com](https://aadedavid.com/en/games/lumare)
 
 | | | | |
 |---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
+| ![Screenshot 1](telas/tela-1.png) | ![Screenshot 2](telas/tela-2.png) | ![Screenshot 3](telas/tela-3.png) | ![Screenshot 4](telas/tela-4.png) |
 
-> **Versão de teste, em construção.** Só rodou em emulador. Pode travar ou ficar lento no console.
+> **Test version, work in progress.** It has only run in an emulator. It may freeze or run slowly on a console.
 
-O mar sobe e desce, e no alto do morro há um farol apagado. Acenda o farol, e a Bruma se abre para outras ilhas. Algumas ainda não existem: você é quem desenha.
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/lumare-dsi/issues).
 
-- Mundo de blocos com arte de gravura em papel.
-- Assombrações do folclore brasileiro, como o Saci e a Boitatá.
-- Ajuda dentro do jogo, no **?** da tela de baixo.
-- Usa caneta, microfone e câmeras. Foto e voz gravadas ficam só no seu cartão. O jogo não acessa a internet.
+The sea rises and falls, and at the top of the hill stands a dark lighthouse. Light it, and the Bruma, the mist, opens the way to other islands. Some of them do not exist yet: you are the one who draws them.
 
-## Controles
-| O que fazer | Com a caneta |
+- **Block world:** drawn in the style of prints on paper.
+- **Brazilian folklore:** haunted by creatures such as the Saci and the Boitatá.
+- **Built-in help:** tap the **?** on the bottom screen.
+- **The whole console:** stylus, microphone and cameras. Photos and voice recordings stay on your SD card, and the game never goes online.
+
+## Controls
+| Action | Control |
 |---|---|
-| Andar | Direcional |
-| Olhar | Arrastar a caneta |
-| Pular | 2 toques, B ou R |
-| Quebrar | Segurar L ou Y |
-| Colocar e usar | Toque curto, ou A |
-| Trocar o item | X, ou tocar no cinto |
-| Pausar e salvar | START |
+| Move | D-pad |
+| Look | Drag the stylus |
+| Jump | Double tap, B or R |
+| Break | Hold L or Y |
+| Place and use | Short tap, or A |
+| Change item | X, or tap the belt |
+| Pause and save | START |
 
-O progresso fica em `lumare.sav`, na raiz do cartão.
+Progress is saved in `lumare.sav`, at the root of the SD card.
 
-## Como abrir
-1. Baixe o arquivo `lumare.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/lumare-dsi/issues), com o modelo do console e uma foto da tela.
+## How to run it
+1. Download `lumare.nds` from the [latest release](https://github.com/aadedavid/lumare-dsi/releases/latest).
+2. On a console, copy it to the SD card and open it from a flashcard or TWiLight Menu++. On a computer, open it in the melonDS emulator.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/lumare-dsi/issues), with your console model and a photo of the screen.
 
-As telas e o vídeo foram gravados em emulador. O vídeo tem som.
+Screenshots and video were recorded in an emulator.
 
-## Idioma
-O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
+## Credits
+**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) and **@mattnozome**. Made with help from AI (Claude, by Anthropic) for code, art and text.
 
-*This game is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
+## License
+Free to download, play and share unmodified. It may not be sold. The source code is not published. Third-party components keep their own licenses, listed in [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
 
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)) e **@mattnozome**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, jogar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+Independent project by fans of the console. Not affiliated with, endorsed by or sponsored by Nintendo.
